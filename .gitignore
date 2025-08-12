@@ -1,0 +1,25 @@
+# Build directories 
+/build/ 
+/cmake-build-*/ 
+/out/ 
+/bin/ 
+/obj/ 
+ 
+# Compiled files 
+*.o 
+*.obj 
+*.exe 
+*.out 
+*.a 
+*.so 
+*.dll 
+*.dylib 
+ 
+# IDE / editor files 
+.vscode/ 
+.idea/ 
+*.user 
+ 
+# OS junk 
+.DS_Store 
+Thumbs.db 
